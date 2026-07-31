@@ -1,355 +1,288 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Careem</title>
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careem Clone</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <!-- Nav bar -->
-     <section id="header">
-        <nav>
-        <div class="logo">Logo</div>
-        <div id="links">
-            <a href="">Services</a>
-            <a href="">Partners</a>
-            <a href="">Careem for business</a>
-            <a href="">Careem Plus</a>
-            <a href="">About us</a>
-           </div>
-           <select name="languages" id="language">
-           <option>English</option>
-           <option>Urdu</option>
-           <option>Hindi</option>
-           </select>
-        </nav>
-     </section>
-     <div class="cards">
 
-        <div class="blue">
-            <h1>Go<br>anywhere</h1>
-            <ul>
-                <li><span class="icon"></span>Rides</li>
-                <li><span class="icon"></span>taxi</li>
-                <li><span class="icon"></span>Bike</li>
-                <li><span class="icon"></span>CarRental</li>
-                <li><span class="icon"></span>SchoolRides</li>
-            </ul>
-            <div class="arrow">-></div>
-        </div>
-
-        <div class="green">
-            <h1>Eat<br>anytime</h1>
-            <ul>
-                <li><span class="icon"></span>Food</li>
-                <li><span class="icon"></span>Dine Out</li>
-            </ul>
-            <div class="arrow">-></div>
-        </div>
-
-        <div class="purple">
-            <h1>Get<br>anything</h1>
-            <ul>
-                <li><span class="icon"></span>Quick</li>
-                <li><span class="icon"></span>Quick electronics</li>
-                <li><span class="icon"></span>SuperMarkets</li>
-                <li><span class="icon"></span>Box</li>
-                <li><span class="icon"></span>Home services</li>
-            </ul>
-            <div class="arrow">-></div>
-        </div>
-
-        <div class="black">
-            <h1>Pay<br>anyone</h1>
-            <ul>
-                <li><span class="icon"></span>Pay</li>
-                <li><span class="icon"></span>Donations</li>
-                <li><span class="icon"></span>Send money</li>
-            </ul>
-            <div class="arrow">-></div>
-        </div>
-     </div>
-
-
-     <!-- Banner Container -->
-  <div class="banner-slider">
-    
-    <!-- Slides Wrapper -->
-    <div class="slides-track" id="sliderTrack">
+  <!-- Header Navigation -->
+  <header id="header">
+    <nav>
+      <div class="logo-container">
+        <!-- HEADER LOGO PLACEHOLDER -->
+        <img class="logo-img" src="./careemLogo.png" alt="Careem Logo">
+      </div>
       
-      <!-- Slide 1 -->
-      <div class="slide">
-        <div class="logo">Careem<span>+</span></div>
-        <h2 class="banner-text">
-          Get <span class="highlight">up to 50% off</span> your DineOut bills
-        </h2>
-        <div class="illustration-food"></div>
-      </div>
-
-      <!-- Slide 2 -->
-      <div class="slide">
-        <div class="logo">Careem<span>+</span></div>
-        <h2 class="banner-text">
-          Get <span class="highlight">Unlimited Free</span> Delivery on Food
-        </h2>
-        <div class="illustration-bike"></div>
-      </div>
-
-      <!-- Slide 3 -->
-      <div class="slide">
-        <div class="logo">Careem<span>+</span></div>
-        <h2 class="banner-text">
-          Save <span class="highlight">10% on Rides</span> every time
-        </h2>
-        <div class="illustration-car"></div>
-      </div>
-
-    </div>
-
-    <!-- Carousel Dots Pagination -->
-    <div class="dots-container" id="dotsContainer">
-      <span class="dot active" onclick="goToSlide(0)"></span>
-      <span class="dot" onclick="goToSlide(1)"></span>
-      <span class="dot" onclick="goToSlide(2)"></span>
-    </div>
-
-  </div>
-<!-- main body -->
-  <section class="text-gray-600 body-font">
-  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
-    <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
-      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900">About us
-        
-      </h1>
-      <p class="mb-8 leading-relaxed">Careem's purpose is to simplify and improve the lives of people and build an awesome organisation that inspires. Learn more about our purpose, people and services.</p>
-      <div class="flex justify-center">
-        <button class="inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg">Read more</button>
-        
-      </div>
-    </div>
-    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
-      <img class="object-cover object-center rounded" alt="hero" src="https://dummyimage.com/720x600">
-    </div>
-  </div>
-</section>
-
-<section class="text-gray-600 body-font">
-  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
-    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0">
-      <img class="object-cover object-center rounded" alt="hero" src="https://dummyimage.com/720x600">
-    </div>
-    <div class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center text-center">
-      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900">Captains
-      </h1>
-      <p class="mb-8 leading-relaxed">Drive or deliver with Careem and earn with every ride. Choose your own hours, enjoy amazing Captain rewards and get professional training.</p>
-      <div class="flex justify-center">
-        <button class="inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg">Read more</button>
-        
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="text-gray-600 body-font">
-  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
-    <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
-      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900">Engineering at Careem
-        
-      </h1>
-      <p class="mb-8 leading-relaxed">Careem is creating cutting-edge technology every day across five tech sites in Europe and the MENAP region, in a mission to build a lasting tech institution that inspires.</p>
-      <div class="flex justify-center">
-        <button class="inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg">Read more</button>
-        
-      </div>
-    </div>
-    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
-      <img class="object-cover object-center rounded" alt="hero" src="https://dummyimage.com/720x600">
-    </div>
-  </div>
-</section>
-
-<section class="text-gray-600 body-font">
-  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
-    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mb-10 md:mb-0">
-      <img class="object-cover object-center rounded" alt="hero" src="https://dummyimage.com/720x600">
-    </div>
-    <div class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center text-center">
-      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900">Our social impact
-      </h1>
-      <p class="mb-8 leading-relaxed">We believe deeply in driving social and economic progress across the region. We use our app to connect customers to the communities that need the most support.</p>
-      <div class="flex justify-center">
-        <button class="inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg">Read more</button> 
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Our blog -->
-<div class="container">
-    <!-- Header -->
-    <header class="blog-header">
-      <h2 class="blog-title">Our blog</h2>
-      <a href="#" class="view-all">View all -></a>
-    </header>
-
-    <!-- Cards Grid -->
-    <div class="blog-grid">
       
-      <!-- Card 1 -->
-      <article class="blog-card">
-        <div class="card-image-wrapper">
-          <img src="https://via.placeholder.com/400x320/0d4d33/ffffff?text=App+Preview+1" alt="A smoother experience">
-        </div>
-        <h3 class="card-title">A smoother experience. Built for you. ✨</h3>
-        <p class="card-description">
-          From smarter Quik filters to Favorites on Food, here are the newest product updates on the Careem app that will help you get things done faster than ever!
-        </p>
-        <a href="#" class="read-more-btn">Read more</a>
-      </article>
+      <div id="links">
+        <a href="#">Services</a>
+        <a href="#">Partners</a>
+        <a href="#">Careem for business</a>
+        <a href="#">Careem Plus</a>
+        <a href="#">About us</a>
+      </div>
 
-      <!-- Card 2 -->
-      <article class="blog-card">
-        <div class="card-image-wrapper">
-          <img src="https://via.placeholder.com/400x320/d1cca8/ffffff?text=Valentine%27s+Day" alt="Valentine's Day">
-        </div>
-        <h3 class="card-title">Valentine's Day, made easy with Careem</h3>
-        <p class="card-description">
-          Valentine's Day should be about love, not last-minute stress. Whether you need a romantic dinner, flowers, or a thoughtful gift, Careem’s curated Valentine’s Day offers have you covered.
-        </p>
-        <a href="#" class="read-more-btn">Read more</a>
-      </article>
+      <select name="languages" class="lang-select">
+        <option>English</option>
+        <option>Urdu</option>
+        <option>Hindi</option>
+      </select>
+    </nav>
+  </header>
+  <div class="video">
+        <video src="./Zoom_XHBGbBaiuS-output.mp4" controls width="750" height="550">Doesnot support Video</video>
+      </div>
 
-      <!-- Card 3 -->
-      <article class="blog-card">
-        <div class="card-image-wrapper">
-          <img src="https://via.placeholder.com/400x320/e8f4f8/ffffff?text=FX+Rates" alt="Zero fees FX rates">
-        </div>
-        <h3 class="card-title">Zero fees & member-only FX rates</h3>
-        <p class="card-description">
-          We're super excited to introduce zero fees on international remittance as well as FX rates cheaper than Google for first-time senders to India or Pakistan – exclusive to Careem Plus members.
-        </p>
-        <a href="#" class="read-more-btn">Read more</a>
-      </article>
+  <main class="container">
 
-    </div>
+    <!-- Category Cards -->
+    <section class="cards-section">
+      <div class="cards-grid">
+        
+        <div class="card blue">
+          <div>
+            <h2>Go<br>anywhere</h2>
+            <ul>
+              <li>• Rides</li>
+              <li>• Taxi</li>
+              <li>• Bike</li>
+              <li>• Car Rental</li>
+              <li>• School Rides</li>
+            </ul>
+          </div>
+          <div class="card-arrow">&rarr;</div>
+        </div>
+
+        <div class="card green">
+          <div>
+            <h2>Eat<br>anytime</h2>
+            <ul>
+              <li>• Food</li>
+              <li>• Dine Out</li>
+            </ul>
+          </div>
+          <div class="card-arrow">&rarr;</div>
+        </div>
+
+        <div class="card purple">
+          <div>
+            <h2>Get<br>anything</h2>
+            <ul>
+              <li>• Quik</li>
+              <li>• Quik Electronics</li>
+              <li>• Supermarkets</li>
+              <li>• Box</li>
+              <li>• Home Services</li>
+            </ul>
+          </div>
+          <div class="card-arrow">&rarr;</div>
+        </div>
+
+        <div class="card dark">
+          <div>
+            <h2>Pay<br>anyone</h2>
+            <ul>
+              <li>• Pay</li>
+              <li>• Donations</li>
+              <li>• Send Money</li>
+            </ul>
+          </div>
+          <div class="card-arrow">&rarr;</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Careem+ Banner -->
+<section class="banner-slider">
+  <!-- Left Content Side -->
+  <div class="banner-content">
+    <div class="banner-logo-text">Careem<span>+</span></div>
+    <h2 class="banner-title">
+      Get <span class="highlight">up to 50% off</span> your DineOut bills
+    </h2>
   </div>
 
-  <!-- footer -->
-   <footer class="text-gray-600 body-font">
-  <div class="container px-5 py-24 mx-auto flex md:items-center lg:items-start md:flex-row md:flex-nowrap flex-wrap flex-col">
-    <div class="w-64 flex-shrink-0 md:mx-0 mx-auto text-center md:text-left">
-      <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-10 h-10 text-white p-2 bg-indigo-500 rounded-full" viewBox="0 0 24 24">
-          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-        </svg>
-        <span class="ml-3 text-xl">Careem</span>
-      </a>
+  <!-- Right Graphic Image Side -->
+  <div class="banner-graphic">
+    <img src="./slider.jfif" alt="DineOut Tray">
+  </div>
+
+  <!-- Bottom Pagination Dots -->
+  <div class="carousel-dots">
+    <span class="dot"></span>
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+    <!-- Feature Content Sections -->
+    <section class="feature-section">
       
+      <!-- Feature 1: About Us -->
+      <div class="feature-container">
+        <div class="feature-text">
+          <h2>About us</h2>
+          <p>Careem's purpose is to simplify and improve the lives of people and build an awesome organisation that inspires. Learn more about our purpose, people and services.</p>
+          <a href="#" class="btn">Read more</a>
+        </div>
+        <div class="feature-image-wrapper">
+          <!-- ABOUT US IMAGE PLACEHOLDER -->
+          <img class="img-placeholder" src="./aboutus.jfif" alt="About us image">
+        </div>
+      </div>
+
+      <!-- Feature 2: Captains -->
+      <div class="feature-container reverse">
+        <div class="feature-text">
+          <h2>Captains</h2>
+          <p>Drive or deliver with Careem and earn with every ride. Choose your own hours, enjoy amazing Captain rewards and get professional training.</p>
+          <a href="#" class="btn1">Read more</a>
+        </div>
+        <div class="feature-image-wrapper">
+          <!-- CAPTAINS IMAGE PLACEHOLDER -->
+          <img class="img-placeholder" src="./captain.jfif" alt="Captains image">
+        </div>
+      </div>
+
+      <!-- Feature 3: Engineering -->
+      <div class="feature-container">
+        <div class="feature-text">
+          <h2>Engineering at Careem</h2>
+          <p>Careem is creating cutting-edge technology every day across five tech sites in Europe and the MENAP region, in a mission to build a lasting tech institution that inspires.</p>
+          <a href="#" class="btn">Read more</a>
+        </div>
+        <div class="feature-image-wrapper">
+          <!-- ENGINEERING IMAGE PLACEHOLDER -->
+          <img class="img-placeholder" src="./app.jfif" alt="Engineering image">
+        </div>
+      </div>
+
+      <!-- Feature 4: Social Impact -->
+      <div class="feature-container reverse">
+        <div class="feature-text">
+          <h2>Our social impact</h2>
+          <p>We believe deeply in driving social and economic progress across the region. We use our app to connect customers to the communities that need the most support.</p>
+          <a href="#" class="btn1">Read more</a>
+        </div>
+        <div class="feature-image-wrapper">
+          <!-- SOCIAL IMPACT IMAGE PLACEHOLDER -->
+          <img class="img-placeholder" src="./socialimpactjfif.jfif" alt="Social impact image">
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+      <header class="blog-header">
+        <h2 class="blog-title">Our blog</h2>
+        <a href="#" class="view-all">View all &rarr;</a>
+      </header>
+
+      <div class="blog-grid">
+        
+        <!-- Blog Card 1 -->
+        <article class="blog-card">
+          <div class="blog-image-wrapper">
+            <!-- BLOG POST 1 IMAGE PLACEHOLDER -->
+            <img class="img-placeholder" src="./ourblog1.jfif" alt="A smoother experience">
+          </div>
+          <h3>A smoother experience. Built for you. ✨</h3>
+          <p>From smarter Quik filters to Favorites on Food, here are the newest product updates on the Careem app that will help you get things done faster than ever!</p>
+          <a href="#" class="read-more-btn">Read more</a>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="blog-card">
+          <div class="blog-image-wrapper">
+            <!-- BLOG POST 2 IMAGE PLACEHOLDER -->
+            <img class="img-placeholder" src="./ourblog2.jfif" alt="Valentine's Day">
+          </div>
+          <h3>Valentine's Day, made easy with Careem</h3>
+          <p>Valentine's Day should be about love, not last-minute stress. Whether you need a romantic dinner, flowers, or a thoughtful gift, Careem’s curated Valentine’s Day offers have you covered.</p>
+          <a href="#" class="read-more-btn">Read more</a>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="blog-card">
+          <div class="blog-image-wrapper">
+            <!-- BLOG POST 3 IMAGE PLACEHOLDER -->
+            <img class="img-placeholder" src="./ourblog3.jfif" alt="Zero fees FX rates">
+          </div>
+          <h3>Zero fees & member-only FX rates</h3>
+          <p>We're super excited to introduce zero fees on international remittance as well as FX rates cheaper than Google for first-time senders to India or Pakistan – exclusive to Careem Plus members.</p>
+          <a href="#" class="read-more-btn">Read more</a>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <!-- FOOTER LOGO PLACEHOLDER -->
+          <img class="footer-logo-img" src="./careemLogo1.png" alt="Careem Logo Footer">
+          <p>Simplifying and improving the lives of people, one service at a time.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Go (Rides)</a></li>
+            <li><a href="#">Eat (Food)</a></li>
+            <li><a href="#">Get (Groceries)</a></li>
+            <li><a href="#">Pay (Careem Pay)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Partners</h4>
+          <ul>
+            <li><a href="#">Become a Captain</a></li>
+            <li><a href="#">Careem for Business</a></li>
+            <li><a href="#">Restaurant Partner</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Join our team</h4>
+          <ul>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Engineering</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Social</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">X (Twitter)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Careem. All rights reserved.</p>
+      </div>
     </div>
-    <div class="flex-grow flex flex-wrap md:pl-20 -mb-10 md:mt-0 mt-10 md:text-left text-center">
-      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Services</h2>
-        <nav class="list-none mb-10">
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">First Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Second Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Third Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Fourth Link</a>
-          </li>
-        </nav>
-      </div>
-      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Partners</h2>
-        <nav class="list-none mb-10">
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">First Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Second Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Third Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Fourth Link</a>
-          </li>
-        </nav>
-      </div>
-      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Join our team</h2>
-        <nav class="list-none mb-10">
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">First Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Second Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Third Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Fourth Link</a>
-          </li>
-        </nav>
-      </div>
-      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">About us</h2>
-        <nav class="list-none mb-10">
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">First Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Second Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Third Link</a>
-          </li>
-          <li>
-            <a class="text-gray-600 hover:text-gray-800">Fourth Link</a>
-          </li>
-        </nav>
-      </div>
-    </div>
-  </div>
-  <div class="bg-gray-100">
-    <div class="container mx-auto py-4 px-5 flex flex-wrap flex-col sm:flex-row">
-      <p class="text-gray-500 text-sm text-center sm:text-left">
-        <a href="https://www.facebook.com/careem" rel="noopener noreferrer" class="text-gray-600 ml-1" target="_blank">@</a>
-      </p>
-      <span class="inline-flex sm:ml-auto sm:mt-0 mt-2 justify-center sm:justify-start">
-        <a class="text-gray-500">
-          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-          </svg>
-        </a>
-        <a class="ml-3 text-gray-500">
-          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
-          </svg>
-        </a>
-        <a class="ml-3 text-gray-500">
-          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
-          </svg>
-        </a>
-        <a class="ml-3 text-gray-500">
-          <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
-            <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
-            <circle cx="4" cy="4" r="2" stroke="none"></circle>
-          </svg>
-        </a>
-      </span>
-    </div>
-  </div>
-</footer>
+  </footer>
 
 </body>
 </html>
